@@ -2,12 +2,17 @@
 
 LabLink is a web application for browsing laboratory services, managing a cart, and placing bookings and maintenance orders.
 
-## Features
+## Project Overview
 
-- Browse laboratory services by category.
-- Register and sign in with Supabase Authentication.
-- Add services to a personal cart and check out.
-- View order receipts.
+LabLink is a web application for managing college laboratory services. Users can discover services, create an account, place items in a cart, and complete an order with a final bill and receipt.
+
+The application provides these core functions:
+
+1. **User Login:** Existing users can securely sign in through Supabase Authentication.
+2. **User Registration:** New users can create an account to access personalized cart and order features.
+3. **Home Page Viewing:** The homepage introduces LabLink and highlights laboratory bookings, maintenance, training, and calibration services.
+4. **Add to Cart:** Users can browse services by category and add selected services to their cart.
+5. **Billing and Receipt Generation:** At checkout, the application calculates the order total, saves the order, and provides a receipt for the completed purchase.
 
 ## Technology
 
