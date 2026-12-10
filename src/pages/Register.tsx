@@ -63,7 +63,7 @@ export default function Register() {
                 value={fullName}
                 onChange={(e) => setFullName(e.target.value)}
                 className="mt-1.5 w-full rounded-lg border border-[#183630]/25 px-3 py-2.5 text-sm text-[#183630] outline-none transition-colors focus:border-[#183630] focus:ring-2 focus:ring-[#183630]/20"
-                placeholder="Sara Ahmed"
+                placeholder="Ahmed Mohammed"
               />
             </div>
             <div>
